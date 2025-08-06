@@ -1,4 +1,4 @@
-# Collaborative Drawing Web App
+# Live Canvas - Collaborative Drawing Web App
 
 A real-time, multi-user collaborative drawing web application, similar to Microsoft Paint, built with vanilla JavaScript. This project allows multiple users to draw on the same canvas simultaneously, with changes reflected in real time for all participants.
 
