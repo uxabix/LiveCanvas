@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore</title>
+    <link rel="stylesheet" href="styles/index.css">
+    <link id="new-page-style" rel="stylesheet" href="">
+    <script src="index.js" type="module" defer></script>
+</head>
+<body>
+    <div class="id" id="id"></div>
+    <div id="replace-container">
+        <nav>
+            <div class="row">
+                <a href="#">Explore</a>
+                <a class="new-project-link" href="#">Create new project</a>
+                <label class="search-label">
+                    Search: 
+                    <input type="text" class="search" placeholder="Type project name here...">
+                </label>
+                <label>
+                    <select class="sort-selector">     
+                        <option value="oldnew">From Oldest to Newest</option>
+                        <option value="newold">From Newest to Oldest</option>
+                        <option value="alphabetical">Alphabetical</option>
+                        <option value="ralphabetical">Reversed Alphabetical</option>
+                    </select>
+                </label>
+            </div>
+        </nav>
+        <div class="container">
+            <div id="projects-container">
+                
+            </div>
+        </div>
+    </div>
+</body>
+</html>
