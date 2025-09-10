@@ -10,8 +10,6 @@ This application was originally developed in June 2024 as an educational project
     -   Kiryl Alishkevich
     -   Radzivon Daroshka
 
-The project was subsequently improved and polished in June 2025 by Kiryl Alishkevich, who undertook further development individually.
-
 ## Features
 
 -   **Real-Time Collaboration:** Multiple users can join a project and draw on the same canvas, seeing each other's changes live.
